@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Raw downloads are large: re-create them with `python -m src.download_data`
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# SQLite databases are rebuilt by the pipeline
+*.db
+
+# CI scratch output
+ci_outputs/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Excel / Tableau lock files
+~$*
+*.twbr
