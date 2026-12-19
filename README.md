@@ -16,7 +16,7 @@ The analysis uses Python (pandas, shapely) for cleaning and spatial joins, SQL f
 
 **[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/nahian.tasnim2112/viz/ChicagoRetailLocationOpportunityMatcher/ChicagoRetailLocationOpportunity)**
 
-[![Dashboard](docs/images/dashboard.png)](https://public.tableau.com/app/profile/nahian.tasnim2112/viz/ChicagoRetailLocationOpportunityMatcher/ChicagoRetailLocationOpportunity)
+![Chicago Retail Location Opportunity dashboard](docs/images/dashboard.png)
 
 The dashboard shows a dual-layer map (Neighborhood scores with every bus stop and 'L' station on top), the top 15 neighborhoods, a transit vs churn quadrant analysis, and weight parameters for what-if analysis.
 
